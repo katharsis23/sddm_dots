@@ -1,4 +1,9 @@
-[Desktop Entry]
-Name=MyCustomTheme
-Comment=Clean Hyprland Entry Theme
-Type=sddm-theme
+[SddmGreeterTheme]
+Name=custom-theme
+Description=Clean Hyprland Entry Theme
+Type=sddm-theme-qt6
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=custom-theme
+Theme-API=2.0
+QtVersion=6

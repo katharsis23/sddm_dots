@@ -1,7 +1,9 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtQuick.Layouts 1.15
-import QtGraphicalEffects 1.15
+// import QtGraphicalEffects 1.15
+import Qt5Compat.GraphicalEffects // Using kdeqt5-compat package
+
 
 Rectangle {
     id: root
@@ -47,11 +49,15 @@ Rectangle {
 
     // Wallpaper chooser
     property var wallpaperList: [
-        "file:///usr/share/sddm/themes/custom/wallpapers/raiden.jpg",
-        "file:///usr/share/sddm/themes/custom/wallpapers/camellya.jpg",
-        "file:///usr/share/sddm/themes/custom/wallpapers/raiden_light.png",
-        "file:///usr/share/sddm/themes/custom/wallpapers/yelan.png",
+        // "file:///usr/share/sddm/themes/custom/wallpapers/raiden.jpg",
+        // "file:///usr/share/sddm/themes/custom/wallpapers/camellya.jpg",
+        // "file:///usr/share/sddm/themes/custom/wallpapers/raiden_light.png",
+        // "file:///usr/share/sddm/themes/custom/wallpapers/yelan.png",
        // "file:///usr/share/sddm/themes/custom/wallpapers/raiden.jpg"
+        Qt.resolvedUrl("wallpapers/raiden.jpg"),
+        Qt.resolvedUrl("wallpapers/camellya.jpg"),
+        Qt.resolvedUrl("wallpapers/raiden_light.png"),
+        Qt.resolvedUrl("wallpapers/yelan.png")
     ]
     
     property int currentBgIndex: 0
